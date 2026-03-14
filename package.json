@@ -1,0 +1,49 @@
+{
+  "name": "lead-radar-ai",
+  "version": "1.0.0",
+  "description": "Lead Radar AI - find real buyers showing public intent.",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit",
+    "worker:reddit": "tsx workers/redditScanner.ts",
+    "worker:github": "tsx workers/githubScanner.ts",
+    "worker:jobs": "tsx workers/jobScanner.ts",
+    "worker:funding": "tsx workers/fundingScanner.ts",
+    "worker:complaint": "tsx workers/complaintScanner.ts",
+    "worker:procurement": "tsx workers/procurementScanner.ts"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "private": true,
+  "dependencies": {
+    "@netlify/plugin-nextjs": "^5.15.8",
+    "@supabase/ssr": "^0.9.0",
+    "@supabase/supabase-js": "^2.98.0",
+    "class-variance-authority": "^0.7.1",
+    "clsx": "^2.1.1",
+    "date-fns": "^4.1.0",
+    "lucide-react": "^0.577.0",
+    "next": "^16.1.6",
+    "react": "^19.2.4",
+    "react-dom": "^19.2.4",
+    "tailwind-merge": "^3.5.0",
+    "zod": "^4.3.6"
+  },
+  "devDependencies": {
+    "@types/node": "^25.3.5",
+    "@types/react": "^19.2.14",
+    "@types/react-dom": "^19.2.3",
+    "autoprefixer": "^10.4.27",
+    "eslint": "^9.39.4",
+    "eslint-config-next": "^16.1.6",
+    "postcss": "^8.5.8",
+    "tailwindcss": "^3.4.17",
+    "tsx": "^4.20.6",
+    "typescript": "^5.9.3"
+  }
+}
